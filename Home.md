@@ -34,3 +34,14 @@ User can slide left and add event to their phone’s native calendar. Blue dots 
 * [ical2json](https://www.npmjs.com/package/ical2json)
 * [request](https://www.npmjs.com/package/request )
 * [async](https://github.com/caolan/async)
+
+
+**Miscellaneous references:**
+
+1. [https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore)
+2. [https://github.com/BuildFire/sdk/wiki/BuildFire-Thumbnail-Component](https://github.com/BuildFire/sdk/wiki/BuildFire-Thumbnail-Component)
+3. [https://github.com/BuildFire/sdk/wiki/Deep-Links](https://github.com/BuildFire/sdk/wiki/Deep-Links)
+4. [https://github.com/BuildFire/sdk/wiki/Spinners](https://github.com/BuildFire/sdk/wiki/Spinners)
+5. [https://github.com/BuildFire/sdk/wiki/How-to-use-Messaging-to-sync-your-Control-to-Widget](https://github.com/BuildFire/sdk/wiki/How-to-use-Messaging-to-sync-your-Control-to-Widget)
+6. [https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation](https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation)
+7. [https://github.com/BuildFire/sdk/wiki/Search-Operators](https://github.com/BuildFire/sdk/wiki/Search-Operators)
